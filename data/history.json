@@ -26,5 +26,12 @@
     "cost_conv": 0.8178121212121212,
     "conversions": 165.0,
     "spend": 134.939
+  },
+  {
+    "week": "23/11",
+    "cpc": 0,
+    "cost_conv": 0,
+    "conversions": 0,
+    "spend": 0
   }
 ]
